@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Toolbox. Use: C, C++, Python, SQL, Git. Built with: Playwright, MongoDB. Learning: AWS, Cloud and Virtualization, DSA.">
+  <defs>
+    <style>
+      .card { fill:#10141B; stroke:#232A36; }
+      .h    { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:15px; letter-spacing:3px; font-weight:700; }
+      .sub  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:12px; fill:#616C7D; }
+      .it   { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:17px; fill:#D4DBE6; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="250" fill="#0B0D11"/>
+
+  <!-- Card 1 · USE (teal) -->
+  <g>
+    <rect class="card" x="12" y="16" width="384" height="220" rx="14"/>
+    <rect x="12" y="16" width="384" height="3" rx="1.5" fill="#2FD6A6"/>
+    <text class="h"   x="40" y="56" fill="#2FD6A6">USE</text>
+    <text class="sub" x="40" y="78">what I open an editor for</text>
+    <g>
+      <rect x="40" y="99"  width="9" height="9" rx="2" fill="#2FD6A6"/><text class="it" x="60" y="108">C</text>
+      <rect x="40" y="128" width="9" height="9" rx="2" fill="#2FD6A6"/><text class="it" x="60" y="137">C++</text>
+      <rect x="40" y="157" width="9" height="9" rx="2" fill="#2FD6A6"/><text class="it" x="60" y="166">Python</text>
+      <rect x="40" y="186" width="9" height="9" rx="2" fill="#2FD6A6"/><text class="it" x="60" y="195">SQL</text>
+      <rect x="40" y="215" width="9" height="9" rx="2" fill="#2FD6A6"/><text class="it" x="60" y="224">Git</text>
+    </g>
+  </g>
+
+  <!-- Card 2 · BUILT WITH (blue) -->
+  <g>
+    <rect class="card" x="408" y="16" width="384" height="220" rx="14"/>
+    <rect x="408" y="16" width="384" height="3" rx="1.5" fill="#5AA2FF"/>
+    <text class="h"   x="436" y="56" fill="#5AA2FF">BUILT&#160;WITH</text>
+    <text class="sub" x="436" y="78">shipped something real with</text>
+    <g>
+      <rect x="436" y="99"  width="9" height="9" rx="2" fill="#5AA2FF"/><text class="it" x="456" y="108">Playwright</text>
+      <rect x="436" y="128" width="9" height="9" rx="2" fill="#5AA2FF"/><text class="it" x="456" y="137">MongoDB</text>
+    </g>
+    <text class="sub" x="436" y="176" fill="#3a4557">next up on this shelf →</text>
+  </g>
+
+  <!-- Card 3 · LEARNING (coral) -->
+  <g>
+    <rect class="card" x="804" y="16" width="384" height="220" rx="14"/>
+    <rect x="804" y="16" width="384" height="3" rx="1.5" fill="#FF7A45"/>
+    <text class="h"   x="832" y="56" fill="#FF7A45">LEARNING</text>
+    <text class="sub" x="832" y="78">currently reading the docs for</text>
+    <g>
+      <rect x="832" y="99"  width="9" height="9" rx="2" fill="#FF7A45"/><text class="it" x="852" y="108">AWS</text>
+      <rect x="832" y="128" width="9" height="9" rx="2" fill="#FF7A45"/><text class="it" x="852" y="137">Cloud &amp; Virtualization</text>
+      <rect x="832" y="157" width="9" height="9" rx="2" fill="#FF7A45"/><text class="it" x="852" y="166">Data Structures &amp; Algorithms</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-label="MovieTracker — an offline-first iOS app for tracking films: watchlist, ratings, reviews and a stats dashboard. Built with SwiftUI, SwiftData and MVVM.">
+  <defs>
+    <radialGradient id="mtGlow" cx="82%" cy="18%" r="60%">
+      <stop offset="0%" stop-color="#5AA2FF" stop-opacity="0.20"/>
+      <stop offset="60%" stop-color="#2FD6A6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#5AA2FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mtBar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#2FD6A6"/><stop offset="100%" stop-color="#5AA2FF"/>
+    </linearGradient>
+    <style>
+      .chip { fill:none; stroke:#2b3441; }
+      .chipT{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:15px; fill:#A6B1C2; }
+      @keyframes twinkle { 0%,100%{opacity:1;} 50%{opacity:.55;} }
+      .ring { animation: twinkle 3s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce){ .ring{ animation:none;} }
+    </style>
+    <symbol id="star" viewBox="-12 -12 24 24">
+      <path d="M0,-11 L3.2,-3.4 L11,-3.4 L4.6,2 L6.8,10 L0,5.2 L-6.8,10 L-4.6,2 L-11,-3.4 L-3.2,-3.4 Z"/>
+    </symbol>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="428" rx="18" fill="#0F131A" stroke="#232A36"/>
+  <rect x="1" y="1" width="998" height="428" rx="18" fill="url(#mtGlow)"/>
+
+  <!-- eyebrow -->
+  <text x="56" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="4" fill="#FF7A45">iOS · SWIFT</text>
+
+  <!-- title -->
+  <text x="54" y="150" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="1" fill="#EAEEF5">MovieTracker</text>
+
+  <!-- subtitle -->
+  <text x="56" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#A6B1C2">offline-first film tracking — watchlist, ratings,</text>
+  <text x="56" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#A6B1C2">reviews &amp; a stats dashboard.</text>
+
+  <!-- tech chips -->
+  <g>
+    <rect class="chip" x="56"  y="252" width="112" height="34" rx="17"/><text class="chipT" x="112" y="274" text-anchor="middle">SwiftUI</text>
+    <rect class="chip" x="180" y="252" width="128" height="34" rx="17"/><text class="chipT" x="244" y="274" text-anchor="middle">SwiftData</text>
+    <rect class="chip" x="320" y="252" width="92"  height="34" rx="17"/><text class="chipT" x="366" y="274" text-anchor="middle">MVVM</text>
+    <rect class="chip" x="424" y="252" width="140" height="34" rx="17"/><text class="chipT" x="494" y="274" text-anchor="middle">Swift Charts</text>
+  </g>
+
+  <!-- rating motif -->
+  <g transform="translate(70,352)">
+    <use href="#star" x="-12" y="-12" width="24" height="24" fill="#F5B63F"/>
+    <use href="#star" x="20"  y="-12" width="24" height="24" fill="#F5B63F"/>
+    <use href="#star" x="52"  y="-12" width="24" height="24" fill="#F5B63F"/>
+    <use href="#star" x="84"  y="-12" width="24" height="24" fill="#F5B63F"/>
+    <use href="#star" x="116" y="-12" width="24" height="24" fill="#2b3441"/>
+    <text x="150" y="6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#616C7D">half-star · drag-to-rate</text>
+  </g>
+
+  <!-- decorative: play ring + stats histogram -->
+  <g transform="translate(760,150)">
+    <circle class="ring" r="70" fill="none" stroke="#5AA2FF" stroke-width="1.5" opacity="0.7"/>
+    <circle r="52" fill="none" stroke="#2FD6A6" stroke-width="1" opacity="0.35"/>
+    <path d="M-16,-24 L28,0 L-16,24 Z" fill="#EAEEF5"/>
+  </g>
+  <g transform="translate(690,300)">
+    <rect class="" x="0"   y="-40" width="18" height="40" rx="3" fill="url(#mtBar)" opacity=".85"/>
+    <rect x="28"  y="-64" width="18" height="64" rx="3" fill="url(#mtBar)" opacity=".85"/>
+    <rect x="56"  y="-30" width="18" height="30" rx="3" fill="url(#mtBar)" opacity=".85"/>
+    <rect x="84"  y="-78" width="18" height="78" rx="3" fill="url(#mtBar)" opacity=".85"/>
+    <rect x="112" y="-52" width="18" height="52" rx="3" fill="url(#mtBar)" opacity=".85"/>
+    <rect x="140" y="-36" width="18" height="36" rx="3" fill="url(#mtBar)" opacity=".85"/>
+    <line x1="-6" y1="4" x2="168" y2="4" stroke="#2b3441"/>
+  </g>
+</svg>

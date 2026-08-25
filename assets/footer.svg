@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="still compiling. always learning. occasionally breaking things.">
+  <defs>
+    <linearGradient id="prog" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2FD6A6"/><stop offset="50%" stop-color="#5AA2FF"/><stop offset="100%" stop-color="#FF7A45"/>
+    </linearGradient>
+    <style>
+      @keyframes ph1 { 0%,26%{opacity:1;} 34%,100%{opacity:0;} }
+      @keyframes ph2 { 0%,28%{opacity:0;} 36%,60%{opacity:1;} 68%,100%{opacity:0;} }
+      @keyframes ph3 { 0%,62%{opacity:0;} 70%,94%{opacity:1;} 100%{opacity:0;} }
+      @keyframes fill { 0%{transform:translate(40px,0) scaleX(0);} 94%,100%{transform:translate(40px,0) scaleX(1);} }
+      @keyframes blink{ 0%,48%{opacity:1;} 49%,100%{opacity:0;} }
+      .p1{ animation: ph1 8s ease-in-out infinite; }
+      .p2{ animation: ph2 8s ease-in-out infinite; opacity:0; }
+      .p3{ animation: ph3 8s ease-in-out infinite; opacity:0; }
+      .fill{ transform-origin:0 0; animation: fill 8s ease-in-out infinite; }
+      .cur{ animation: blink 1.1s step-end infinite; }
+      @media (prefers-reduced-motion: reduce){
+        .p1,.p2,.p3,.fill,.cur{ animation:none !important; }
+        .p1{opacity:1;} .p2,.p3{opacity:0;} .fill{transform:translate(40px,0) scaleX(1);}
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="118" rx="16" fill="#10141B" stroke="#232A36"/>
+
+  <text x="40" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#3a4557">~/thanks-for-scrolling</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24">
+    <text class="p1" x="40" y="84"><tspan fill="#616C7D">$ </tspan><tspan fill="#2FD6A6">still compiling.</tspan><tspan class="cur" dx="6" fill="#EAEEF5">▋</tspan></text>
+    <text class="p2" x="40" y="84"><tspan fill="#616C7D">$ </tspan><tspan fill="#5AA2FF">always learning.</tspan><tspan class="cur" dx="6" fill="#EAEEF5">▋</tspan></text>
+    <text class="p3" x="40" y="84"><tspan fill="#616C7D">$ </tspan><tspan fill="#FF7A45">occasionally breaking things.</tspan><tspan class="cur" dx="6" fill="#EAEEF5">▋</tspan></text>
+  </g>
+
+  <rect x="40" y="101" width="1120" height="2" rx="1" fill="#1b2331"/>
+  <rect class="fill" x="0" y="101" width="1120" height="2" rx="1" fill="url(#prog)"/>
+</svg>

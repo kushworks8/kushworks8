@@ -5,11 +5,7 @@
   If you read markdown for fun, we'd probably get along.
 -->
 
-# Kushagra Singh
-
-> *figuring out what's happening underneath.*
-
-<samp>~ cs undergrad · cloud & virtualization · upes, dehradun</samp>
+<img src="assets/hero.gif" alt="Kushagra Singh — figuring out what's happening underneath." width="100%" />
 
 <br>
 
@@ -18,43 +14,39 @@ structure under the app, the OS keeping it alive, the infrastructure letting it 
 I still learn the same way I started: build a small thing, break it on purpose, and
 stick around long enough to understand *why* it broke.
 
----
+<br>
 
 ### `~/currently`
 
-- Specializing in **Cloud Computing & Virtualization** at UPES, Dehradun
-- Getting properly comfortable with **C++** and **DSA** — less guessing, more knowing
-- Poking at **cloud** and **AI/ML**, and the systems humming quietly underneath them
+<img src="assets/currently.gif" alt="Currently: C++/DSA, Cloud & Virtualization, AI/ML, and building things." width="100%" />
 
----
+<br>
 
 ### `~/selected-work`
 
 Not a portfolio — just a couple of things I couldn't leave alone.
 
-> **[Instagram Unsend](https://github.com/kushworks8/InstagramUnsend)** — a human-supervised
-> Python tool that bulk-unsends *your own* Instagram DMs with Playwright. It detects messages
-> dynamically, checks you actually own one before touching it, scrolls adaptively through the
-> history, and keeps a hard emergency stop for the moment you change your mind mid-run.
->
-> &nbsp;&nbsp;<samp>python · playwright · chromium</samp>
+**[Instagram Unsend](https://github.com/kushworks8/InstagramUnsend)** &nbsp;·&nbsp; <samp>python · playwright</samp>
+A human-supervised tool that bulk-unsends *your own* Instagram DMs — it detects messages live, checks you actually own one before touching it, and stops the instant you change your mind.
+
+<a href="https://github.com/kushworks8/InstagramUnsend"><img src="assets/instagram-unsend.png" alt="Instagram Unsend — Python/Playwright automation flow" width="100%" /></a>
+
+<br>
+
+**[MovieTracker](https://github.com/kushworks8/MovieTracker)** &nbsp;·&nbsp; <samp>swift · swiftui</samp>
+An offline-first iOS app for tracking films — watchlist, ratings, reviews, and a stats dashboard, built on a clean, fully-tested MVVM core.
+
+<a href="https://github.com/kushworks8/MovieTracker"><img src="assets/movietracker.svg" alt="MovieTracker — offline-first iOS app, SwiftUI · SwiftData · MVVM" width="100%" /></a>
 
 The rest is usually mid-build. The good ones start as experiments I can't put down.
 
----
+<br>
 
 ### `~/toolbox`
 
-The stuff I actually open an editor for —
-**C**, **C++**, **Python** and **SQL**, wired together with **Git**.
+<img src="assets/toolbox.svg" alt="Toolbox — Use: C, C++, Python, SQL, Git. Built with: Playwright, MongoDB. Learning: AWS, Cloud & Virtualization, DSA." width="100%" />
 
-Things I've built something real with and want to know better —
-**Playwright** and **MongoDB**.
-
-And what I'm currently reading the docs for —
-**AWS**, **cloud & virtualization**, and enough **DSA** to stop guessing.
-
----
+<br>
 
 ### `~/outside-the-terminal`
 
@@ -76,13 +68,13 @@ verdict: worth every single one
 
 </details>
 
----
+<br>
 
 ### `~/known-issues`
 
 <samp>known bug:</samp> occasionally rewrites working code just to see how it works. `wontfix` — that's kind of the whole point.
 
----
+<br>
 
 ### `~/say-hi`
 
@@ -94,4 +86,4 @@ verdict: worth every single one
 
 <br>
 
-<sub>still compiling.</sub>
+<img src="assets/footer.gif" alt="still compiling. always learning. occasionally breaking things." width="100%" />
