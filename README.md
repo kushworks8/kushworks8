@@ -20,6 +20,8 @@ stick around long enough to understand *why* it broke.
 
 <img src="assets/currently.gif" alt="Currently: C++/DSA, Cloud & Virtualization, AI/ML, and building things." width="100%" />
 
+<img src="assets/system.gif" alt="What I'm exploring — software flows through DSA, Cloud & Virtualization, and AI/ML, down to the systems underneath." width="100%" />
+
 <br>
 
 ### `~/selected-work`
@@ -73,6 +75,14 @@ verdict: worth every single one
 ### `~/known-issues`
 
 <samp>known bug:</samp> occasionally rewrites working code just to see how it works. `wontfix` — that's kind of the whole point.
+
+<br>
+
+### `~/activity`
+
+<img src="assets/wave.gif" alt="The last year of GitHub contributions drawn as a waveform — quiet at first, starting to build recently." width="100%" />
+
+<sub>a year of building, traced one commit at a time.</sub>
 
 <br>
 
